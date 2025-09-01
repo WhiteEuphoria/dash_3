@@ -1,0 +1,49 @@
+{
+	"folders": [
+		{
+			"path": "3333"
+		},
+		{
+			"path": "app"
+		},
+		{
+			"path": "backups"
+		},
+		{
+			"path": "bootstrap"
+		},
+		{
+			"path": "config"
+		},
+		{
+			"path": "database"
+		},
+		{
+			"path": "lang"
+		},
+		{
+			"path": "node_modules"
+		},
+		{
+			"path": "public"
+		},
+		{
+			"path": "resources"
+		},
+		{
+			"path": "routes"
+		},
+		{
+			"path": "scripts"
+		},
+		{
+			"path": "storage"
+		},
+		{
+			"path": "tests"
+		},
+		{
+			"path": "vendor"
+		}
+	]
+}
